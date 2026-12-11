@@ -5,7 +5,7 @@ const dropdown = document.querySelector("#colorSelect");
 removeButton .addEventListener("click",()=>{
 	const index=dropdown.selectedIndex;
 	if(index>=0){
-		dropdown.removeChild(dropdown.options[index]);
+		dropdown.remove(index);
 	}
 })
 
